@@ -1,5 +1,6 @@
 #!/bin/bash
 # Codex notify wrapper: 원본 알림 + Bark 동시 발송
+source ~/.zshenv 2>/dev/null || true
 ORIGINAL="/Users/taeyun/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
 
 # 페이로드 로그 (첫 실행 시 디버그용, 확인 후 삭제 가능)
